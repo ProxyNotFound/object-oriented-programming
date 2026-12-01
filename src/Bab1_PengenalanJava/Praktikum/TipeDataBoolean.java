@@ -1,4 +1,4 @@
-package Bab2.Praktikum;
+package Bab1_PengenalanJava.Praktikum;
 
 public class TipeDataBoolean {
     static void main(String[] args) {

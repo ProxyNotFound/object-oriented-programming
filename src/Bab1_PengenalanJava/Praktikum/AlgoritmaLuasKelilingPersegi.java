@@ -1,4 +1,4 @@
-package Bab2.Praktikum;
+package Bab1_PengenalanJava.Praktikum;
 
 import java.util.Scanner;
 
