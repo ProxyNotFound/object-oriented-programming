@@ -1,4 +1,4 @@
-package Bab7.Tugas;
+package Bab6_AccessModifier.tugas;
 
 import java.util.Scanner;
 

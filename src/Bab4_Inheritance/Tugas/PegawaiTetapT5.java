@@ -1,4 +1,4 @@
-package Bab5.Tugas;
+package Bab4_Inheritance.tugas;
 
 public class PegawaiTetapT5 extends PegawaiT5 {
     private final double gajiBulanan;

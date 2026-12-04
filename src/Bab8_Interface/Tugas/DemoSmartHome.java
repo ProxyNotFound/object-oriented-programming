@@ -1,4 +1,4 @@
-package Bab8_Interface.Tugas;
+package Bab8_Interface.tugas;
 
 import java.util.ArrayList;
 import java.util.Scanner;

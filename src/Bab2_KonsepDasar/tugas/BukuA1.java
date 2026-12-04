@@ -1,4 +1,4 @@
-package Bab3.Tugas;
+package Bab2_KonsepDasar.tugas;
 
 public class BukuA1 {
     String judul;

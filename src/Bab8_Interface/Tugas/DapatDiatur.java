@@ -1,4 +1,4 @@
-package Bab8_Interface.Tugas;
+package Bab8_Interface.tugas;
 
 public interface DapatDiatur {
     void aturNilai(int nilai);

@@ -1,4 +1,4 @@
-package Bab7_AbstractClass.Tugas;
+package Bab7_AbstractClass.tugas;
 
 public abstract class Pembayaran8T {
     private final String idTransaksi;

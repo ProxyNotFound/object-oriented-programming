@@ -1,4 +1,4 @@
-package Bab6.Tugas;
+package Bab5_Polymorphism.tugas;
 
 import java.text.NumberFormat;
 import java.util.Locale;

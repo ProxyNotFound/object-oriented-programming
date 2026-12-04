@@ -1,4 +1,4 @@
-package Bab7_AbstractClass.Tugas;
+package Bab7_AbstractClass.tugas;
 
 public class EWallet8T extends Pembayaran8T {
     public EWallet8T(String idTransaksi, double jumlah) {

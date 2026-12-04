@@ -1,4 +1,8 @@
-package Bab8.Praktikum;
+package Bab7_AbstractClass.praktikum4;
+
+import Bab7_AbstractClass.praktikum3.BangunDatar83;
+import Bab7_AbstractClass.praktikum3.Lingkaran83;
+import Bab7_AbstractClass.praktikum3.PersegiPanjang83;
 
 public class DemoPolimorfisme84 {
     static void main(String[] args) {

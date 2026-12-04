@@ -1,4 +1,6 @@
-package Bab8.Praktikum;
+package Bab7_AbstractClass.praktikum4;
+
+import Bab7_AbstractClass.praktikum3.BangunDatar83;
 
 public class Segitiga84 extends BangunDatar83 {
     private final double alas;

@@ -1,4 +1,4 @@
-package Bab3.Praktikum;
+package Bab2_KonsepDasar.praktikum1;
 
 public class MahasiswaP1 {
     String nim;

@@ -1,4 +1,4 @@
-package Bab5.Tugas;
+package Bab4_Inheritance.tugas;
 
 import java.util.ArrayList;
 import java.util.Scanner;

@@ -1,6 +1,13 @@
-package Bab8.Praktikum;
+package Bab7_AbstractClass.praktikum6;
 
-void main(String[] args) {
+import Bab7_AbstractClass.praktikum2.Karyawan82;
+import Bab7_AbstractClass.praktikum2.KaryawanKontrak82;
+import Bab7_AbstractClass.praktikum2.KaryawanTetap82;
+
+import java.util.Scanner;
+
+public class DemoKaryawan86 {
+    static void main(String[] args) {
         Scanner input = new Scanner(System.in);
         System.out.println("=== SISTEM PENGGAJIAN ===");
         System.out.println("1. Karyawan Tetap");

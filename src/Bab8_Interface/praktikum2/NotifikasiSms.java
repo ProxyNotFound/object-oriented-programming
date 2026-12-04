@@ -9,7 +9,7 @@ public class NotifikasiSms implements Notifikasi {
 
     @Override
     public void kirim(String pesan) {
-        if (pesanValid(pesan)) {
+        if (Notifikasi.pesanValid(pesan)) {
             System.out.println(AWALAN + "SMS ke " + nomor + ": " + pesan);
         } else {
             System.out.println("Pesan tidak boleh kosong");

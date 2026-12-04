@@ -1,4 +1,4 @@
-package Bab7.Tugas;
+package Bab6_AccessModifier.tugas;
 
 public class MahasiswaT7 {
     private final String nim;

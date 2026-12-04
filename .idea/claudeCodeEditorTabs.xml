@@ -1,20 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ClaudeCodeEditorTabs">
-    <option name="activeSessionId" value="5a5d445b-5b46-467f-9394-6eac8cee8cab" />
+    <option name="activeSessionId" value="b15bb760-4f77-4bfa-8c0d-8a0b5fb26fe7" />
     <option name="openSessionIds">
       <list>
         <option value="5a5d445b-5b46-467f-9394-6eac8cee8cab" />
+        <option value="2a4234e9-aee9-4a6a-97ca-bb57baaca407" />
+        <option value="b15bb760-4f77-4bfa-8c0d-8a0b5fb26fe7" />
       </list>
     </option>
     <option name="sessionPaths">
       <map>
+        <entry key="2a4234e9-aee9-4a6a-97ca-bb57baaca407" value="/sessions/03859045-cd36-4f6b-82fe-73f90592bcb4" />
         <entry key="5a5d445b-5b46-467f-9394-6eac8cee8cab" value="/sessions/new" />
+        <entry key="b15bb760-4f77-4bfa-8c0d-8a0b5fb26fe7" value="/sessions/new" />
       </map>
     </option>
     <option name="sessionTitles">
       <map>
+        <entry key="2a4234e9-aee9-4a6a-97ca-bb57baaca407" value="tolong buatkan aku code java untuk praktikum denga" />
         <entry key="5a5d445b-5b46-467f-9394-6eac8cee8cab" value="Claude Code" />
+        <entry key="b15bb760-4f77-4bfa-8c0d-8a0b5fb26fe7" value="Claude Code" />
       </map>
     </option>
   </component>

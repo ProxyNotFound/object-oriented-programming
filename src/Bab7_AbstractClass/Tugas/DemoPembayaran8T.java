@@ -1,4 +1,4 @@
-package Bab7_AbstractClass.Tugas;
+package Bab7_AbstractClass.tugas;
 
 import java.util.ArrayList;
 import java.util.Scanner;

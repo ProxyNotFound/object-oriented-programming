@@ -1,4 +1,4 @@
-package Bab6.Tugas;
+package Bab5_Polymorphism.tugas;
 
 public class Shape {
     public double hitungLuas() {

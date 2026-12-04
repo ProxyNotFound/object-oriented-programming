@@ -1,4 +1,4 @@
-package Bab3.Praktikum;
+package Bab2_KonsepDasar.praktikum2;
 
 import java.util.Scanner;
 

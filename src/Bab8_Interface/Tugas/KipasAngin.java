@@ -1,4 +1,4 @@
-package Bab8_Interface.Tugas;
+package Bab8_Interface.tugas;
 
 public class KipasAngin implements Perangkat, DapatDiatur {
     private final String nama;

@@ -1,4 +1,4 @@
-package Bab3.Tugas;
+package Bab2_KonsepDasar.tugas;
 
 import java.util.Scanner;
 

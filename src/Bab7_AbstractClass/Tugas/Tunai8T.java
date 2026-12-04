@@ -1,4 +1,4 @@
-package Bab7_AbstractClass.Tugas;
+package Bab7_AbstractClass.tugas;
 
 public class Tunai8T extends Pembayaran8T {
     public Tunai8T(String idTransaksi, double jumlah) {

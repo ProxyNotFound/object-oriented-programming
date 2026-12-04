@@ -1,4 +1,4 @@
-package Bab4.Tugas;
+package Bab3_Constructor.tugas;
 
 import java.util.Scanner;
 
